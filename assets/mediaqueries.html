@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+      <style>
+         .container{
+                display: grid;
+                grid-template-columns: 475px 475px 475px;
+                gap:10px;
+            }
+              img{
+                height:250px;
+                width:475px;
+                object-fit: cover;
+               
+            }
+       @media (max-width: 768px){
+          .container{
+                display: grid;
+                grid-template-columns: 475px 475px;
+                gap:10px;
+            }
+              img{
+                height:250px;
+                width:475px;
+                object-fit: cover;
+            }
+       }
+       
+        @media (max-width:600px){
+            .container{
+                display: grid;
+                grid-template-columns: 475px;
+                gap:10px;
+            }
+            img{
+                height:250px;
+                width:475px;
+                object-fit: cover;
+            }
+            }
+    @media (min-width:768px){
+         .container{
+                display: grid;
+                grid-template-columns: 475px 475px 475px;
+                gap:10px;
+            }
+              img{
+                height:250px;
+                width:475px;
+                object-fit: cover;
+            }
+    }
+      </style>
+</head>
+<body>
+    <div class="container">
+        <img src="img1.png" alt="">
+        <img src="img2.jpeg" alt="">
+        <img src="img3.jpeg" alt="">
+        <img src="img4.jpeg" alt="">
+        <img src="img5.png" alt="">
+        <img src="img6.jpeg" alt="">
+        <img src="img7.jpeg" alt="">
+        <img src="img8.jpeg" alt="">
+        <img src="img9.jpeg" alt="">
+    </div>
+</body>
+</html>
